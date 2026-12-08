@@ -1,6 +1,6 @@
 # Сгенерированные списки для Keenetic
 
-Обновлено: 2026-12-07 07:09:29 (UTC)
+Обновлено: 2026-12-08 10:23:56 (UTC)
 
 Файл собран автоматически, не редактируйте руками — он будет перезаписан
 при следующем запуске workflow. Правьте `scripts/build.py`.
@@ -98,8 +98,8 @@
 ### cloudfront  (`217` подсетей, источник `Subnets/IPv4/cloudfront.lst`)
 - `cloudfront0.bat` (217 строк) — https://raw.githubusercontent.com/nncat01/keenetic-lists/main/output/subnets/cloudfront0.bat
 
-### digitalocean  (`175` подсетей, источник `Subnets/IPv4/digitalocean.lst`)
-- `digitalocean0.bat` (175 строк) — https://raw.githubusercontent.com/nncat01/keenetic-lists/main/output/subnets/digitalocean0.bat
+### digitalocean  (`176` подсетей, источник `Subnets/IPv4/digitalocean.lst`)
+- `digitalocean0.bat` (176 строк) — https://raw.githubusercontent.com/nncat01/keenetic-lists/main/output/subnets/digitalocean0.bat
 
 ### discord  (`10` подсетей, источник `Subnets/IPv4/discord.lst`)
 - `discord0.bat` (10 строк) — https://raw.githubusercontent.com/nncat01/keenetic-lists/main/output/subnets/discord0.bat
@@ -113,8 +113,8 @@
 ### meta  (`81` подсетей, источник `Subnets/IPv4/meta.lst`)
 - `meta0.bat` (81 строк) — https://raw.githubusercontent.com/nncat01/keenetic-lists/main/output/subnets/meta0.bat
 
-### ovh  (`657` подсетей, источник `Subnets/IPv4/ovh.lst`)
-- `ovh0.bat` (657 строк) — https://raw.githubusercontent.com/nncat01/keenetic-lists/main/output/subnets/ovh0.bat
+### ovh  (`662` подсетей, источник `Subnets/IPv4/ovh.lst`)
+- `ovh0.bat` (662 строк) — https://raw.githubusercontent.com/nncat01/keenetic-lists/main/output/subnets/ovh0.bat
 
 ### roblox  (`2` подсетей, источник `Subnets/IPv4/roblox.lst`)
 - `roblox0.bat` (2 строк) — https://raw.githubusercontent.com/nncat01/keenetic-lists/main/output/subnets/roblox0.bat
