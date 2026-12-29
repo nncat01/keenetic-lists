@@ -1,6 +1,6 @@
 # Сгенерированные списки для Keenetic
 
-Обновлено: 2026-12-28 05:29:15 (UTC)
+Обновлено: 2026-12-29 06:31:31 (UTC)
 
 Файл собран автоматически, не редактируйте руками — он будет перезаписан
 при следующем запуске workflow. Правьте `scripts/build.py`.
@@ -113,8 +113,8 @@
 ### meta  (`81` подсетей, источник `Subnets/IPv4/meta.lst`)
 - `meta0.bat` (81 строк) — https://raw.githubusercontent.com/nncat01/keenetic-lists/main/output/subnets/meta0.bat
 
-### ovh  (`666` подсетей, источник `Subnets/IPv4/ovh.lst`)
-- `ovh0.bat` (666 строк) — https://raw.githubusercontent.com/nncat01/keenetic-lists/main/output/subnets/ovh0.bat
+### ovh  (`669` подсетей, источник `Subnets/IPv4/ovh.lst`)
+- `ovh0.bat` (669 строк) — https://raw.githubusercontent.com/nncat01/keenetic-lists/main/output/subnets/ovh0.bat
 
 ### roblox  (`2` подсетей, источник `Subnets/IPv4/roblox.lst`)
 - `roblox0.bat` (2 строк) — https://raw.githubusercontent.com/nncat01/keenetic-lists/main/output/subnets/roblox0.bat
